@@ -22,5 +22,5 @@ modules:
     buildsystem: qmake
     sources:
       - type: archive
-        url: https://github.com/Eqonomize/eqonomize/releases/download/v1.5.13/eqonomize-1.5.13.tar.gz
-        sha256: a09c94db58bd938caaffc06a1e83dadcaa98777840461ee843605eaa6ce971fb
+        url: https://github.com/Eqonomize/eqonomize/releases/download/v1.5.14/eqonomize-1.5.14.tar.gz
+        sha256: 3472ae366828481397ba09d3ee6294742c34196f91514b61b6ebd7bba3ac7139
